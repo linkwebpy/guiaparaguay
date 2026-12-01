@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guía de Paraguay</title>
-<meta name="description" content="Guía de Asunción y Paraguay para quien llega por primera vez: dónde comer, qué ver, cómo moverse, escapadas y vida nocturna. Hecha por una familia paraguaya.">
-<meta property="og:title" content="Guía de Paraguay">
-<meta property="og:description" content="Dónde comer, qué ver y cómo moverte en Asunción, por una familia paraguaya.">
+<meta name="description" content="Guía de Asunción y Paraguay para quien llega por primera vez, en español e inglés: dónde comer, qué ver, cómo moverse, escapadas y vida nocturna. Hecha por una familia paraguaya.">
+<meta property="og:title" content="Guía de Paraguay · Paraguay Guide">
+<meta property="og:description" content="Dónde comer, qué ver y cómo moverte en Asunción. Where to eat, what to see and how to get around in Asunción.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ece3d3'/%3E%3Cpath d='M32 10c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z' fill='none' stroke='%230f3d2e' stroke-width='4'/%3E%3Ccircle cx='32' cy='26' r='6' fill='%230f3d2e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,12 @@ a{color:var(--green)}
 .sec{padding-block:clamp(44px,6vw,80px)}
 .sec+.sec{border-top:1px solid var(--line)}
 .muted{color:var(--soft)}
-.logo{text-align:center;padding:26px 16px 14px}
+.logo{position:relative;text-align:center;padding:26px 16px 14px}
+.lang{position:absolute;right:max(4vw,16px);top:24px;display:flex;border:1px solid var(--bline);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{font:600 13px Inter,sans-serif;letter-spacing:.02em;padding:0 14px;min-height:36px;min-width:44px;background:transparent;border:0;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--green);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
+@media(max-width:600px){.lang{position:static;width:max-content;margin:0 auto 12px}.logo{padding-top:16px}}
 .logo b{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:22px;letter-spacing:-.03em}
 .logo span{display:block;font-size:13px;color:var(--soft);margin-top:2px}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
@@ -131,7 +136,7 @@ footer .end{margin:28px 0 0;padding-top:18px;border-top:1px solid var(--bline);f
 <body>
 <svg id="iconlib" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
 
-<div class="logo"><b>Guía de Paraguay</b><span>Asunción y alrededores, por una familia paraguaya</span></div>
+<div class="logo"><div class="lang" id="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div><b>Guía de Paraguay</b><span>Asunción y alrededores, por una familia paraguaya</span></div>
 <nav aria-label="Secciones"><div class="scroll" id="nav"></div></nav>
 
 <header class="wrap">
@@ -359,6 +364,146 @@ const WORDS = [
 const SUB = {comer:'Restaurantes, cafés y dulces', interes:'Historia y paseos', shoppings:'Compras y aire acondicionado', daytrips:'A una o dos horas', ciudades:'Si tenés más días', noche:'Bares y boliches'};
 const SHORT = {interes:'Qué ver', daytrips:'Escapadas', ciudades:'Otras ciudades', comer:'Dónde comer', noche:'Vida nocturna'};
 
+/* ===== Traducciones al inglés: "texto en español": "English text" ===== */
+const EN = {
+  'Guía de Paraguay':'Paraguay Guide',
+  'Asunción y alrededores, por una familia paraguaya':'Asunción and beyond, by a Paraguayan family',
+  'Paraguay para quien llega por primera vez':'Paraguay for first‑time visitors',
+  'Dónde comer, qué ver, cómo moverte y todo lo que nadie te avisa antes de aterrizar en Asunción.':'Where to eat, what to see, how to get around, and everything nobody tells you before you land in Asunción.',
+  '¡Hola!':'Hi there!',
+  'Somos una familia paraguaya que viaja mucho y nos encanta recorrer Asunción y Paraguay. Por eso les dejamos esta guía con todo lo necesario para que cualquier turista disfrute al máximo de su estadía.':'We are a Paraguayan family who travels a lot and loves exploring Asunción and Paraguay. That is why we put together this guide with everything a visitor needs to make the most of their stay.',
+  'Todo lo que recomendamos acá lo probamos nosotros. Si es tu primera vez, empezá por lo básico, o elegí directamente una categoría.':'We have personally tried everything we recommend here. If it is your first time, start with the basics, or jump straight to a category.',
+  'Con cariño, desde Asunción':'With love, from Asunción',
+  'Explorá por categoría':'Explore by category',
+  'Elegí qué tenés ganas de hacer.':'Pick what you feel like doing.',
+  'Empezá acá: lo que nadie te cuenta':'Start here: what nobody tells you',
+  'Las cosas que un local da por sentadas y que a un visitante le cambian el viaje.':'The things locals take for granted that can make or break a visitor’s trip.',
+  'Lo más importante':'Most important',
+  'Asunción no es una ciudad para caminar':'Asunción is not a walkable city',
+  'Las distancias son largas, las veredas son irregulares (o no hay), hace mucho calor y casi no hay recorridos peatonales entre zonas. Lo normal es moverse en Bolt o Uber de puerta a puerta. Caminar sí funciona dentro de una misma zona, como el centro histórico o un shopping y sus alrededores.':'Distances are long, sidewalks are uneven (or missing), it is very hot, and there are almost no walking routes between neighborhoods. Locals get around door to door with Bolt or Uber. Walking does work within a single area, like the historic downtown or around a shopping mall.',
+  'Cómo moverte':'Getting around',
+  'Bolt y Uber':'Bolt and Uber',
+  'Bajate las dos antes de llegar: cuando hay mucha demanda una tarda y otra no. Desde el aeropuerto podés pedir un auto por app o tomar un taxi oficial (más caro).':'Download both before you arrive: when demand is high, one may take a while and the other won’t. From the airport you can book a car through either app or take an official taxi (more expensive).',
+  'Clima':'Weather',
+  'El calor es en serio':'The heat is serious',
+  'De noviembre a marzo es común pasar los 35 °C. Planeá paseos temprano o al atardecer, con agua, protector y ropa liviana.':'From November to March it often goes above 35 °C (95 °F). Plan outings early in the morning or at sunset, and bring water, sunscreen and light clothes.',
+  'Lluvia':'Rain',
+  'Cuando llueve fuerte, esperá':'When it pours, wait it out',
+  'Con tormentas fuertes algunas calles se inundan en minutos (los famosos raudales). No intentes cruzarlas: suele bajar rápido.':'During heavy storms some streets flood within minutes (the famous “raudales”). Don’t try to cross them: the water usually goes down quickly.',
+  'Plata':'Money',
+  'Tarjeta en la ciudad, efectivo afuera':'Cards in the city, cash outside it',
+  'En Asunción se paga con tarjeta casi en todos lados. En pueblos, mercados y puestos llevá guaraníes en efectivo. Cambiá dólares en casas de cambio.':'In Asunción you can pay by card almost everywhere. In small towns, markets and street stalls, carry guaraníes in cash. Exchange dollars at exchange houses (casas de cambio).',
+  'Seguridad':'Safety',
+  'Tranquila, con sentido común':'Calm, with common sense',
+  'No andes con el celular en la mano por la calle, sobre todo en el centro de noche. Para volver tarde, siempre app.':'Don’t walk around with your phone in your hand, especially downtown at night. To get back late, always use an app.',
+  'Moneda':'Currency',
+  'Guaraní (₲). 100.000 ₲ es un billete común.':'Guaraní (₲). 100,000 ₲ is a common bill.',
+  'Idiomas':'Languages',
+  'Español y guaraní. Poco inglés.':'Spanish and Guaraní. Little English.',
+  'Enchufe':'Plugs',
+  'Tipo C, 220 V.':'Type C, 220 V.',
+  'Emergencias':'Emergencies',
+  'Aeropuerto':'Airport',
+  'Silvio Pettirossi (ASU), en Luque, a unos 15 km del centro.':'Silvio Pettirossi (ASU), in Luque, about 15 km from downtown.',
+  'Agua':'Water',
+  'Mejor embotellada.':'Bottled is best.',
+  'No encontré lugares con esa búsqueda. Probá con otra palabra o un barrio.':'No places match that search. Try another word or a neighborhood.',
+  'Comida típica que tenés que probar':'Local food you have to try',
+  'Más allá de dónde comas, buscá estos nombres en el menú o en cualquier copetín.':'Wherever you eat, look for these names on the menu or at any copetín (local diner).',
+  'Guaraní básico':'Basic Guaraní',
+  'Nadie espera que lo hables, pero una palabra en guaraní saca sonrisas al instante.':'Nobody expects you to speak it, but a single word in Guaraní gets instant smiles.',
+  'Cuándo venir':'When to visit',
+  'Se puede todo el año; depende de cuánto calor aguantes.':'Any time of year works; it depends on how much heat you can take.',
+  'Abril a septiembre':'April to September',
+  'Lo más cómodo. Días templados y algunas olas de frío. En invierno florecen los lapachos y la ciudad se pinta de rosa y amarillo.':'The most comfortable season. Mild days and the occasional cold snap. In winter the lapacho trees bloom and the city turns pink and yellow.',
+  'Octubre a marzo':'October to March',
+  'Verano largo y muy caluroso, con tormentas fuertes. Ideal para lagos, piletas y planes de noche.':'Long, very hot summer with strong storms. Great for lakes, pools and nights out.',
+  '¿Venís a Paraguay?':'Coming to Paraguay?',
+  'Esta guía la armamos y actualizamos nosotros, con lugares que conocemos y recomendamos de verdad. Si tenés preguntas antes de tu viaje, escribinos.':'We put this guide together and keep it updated ourselves, with places we know and truly recommend. If you have questions before your trip, write to us.',
+  'Guía de Paraguay · hecha en Asunción':'Paraguay Guide · made in Asunción',
+
+  'Lugares de interés en Asunción':'Places to see in Asunción',
+  'La parte histórica de la ciudad se concentra en el centro, cerca de la bahía. Se puede recorrer caminando por la mañana o al atardecer.':'The historic part of the city is concentrated downtown, near the bay. You can explore it on foot in the morning or at sunset.',
+  'Centro':'Downtown',
+  'Sede del Gobierno, frente a la bahía de Asunción. De noche se ilumina y es una de las postales de la ciudad.':'The seat of government, facing the Bay of Asunción. It lights up at night and is one of the city’s classic views.',
+  'historia':'history', 'centro':'downtown', 'cultura':'culture', 'aire libre':'outdoors', 'atardecer':'sunset',
+  'Monumento donde descansan figuras clave de la historia paraguaya, sobre la calle Palma.':'Monument where key figures of Paraguayan history rest, on Palma Street.',
+  'Conjunto de casas históricas restauradas frente al Palacio, hoy centro cultural.':'A group of restored historic houses facing the Palace, now a cultural center.',
+  'Paseo junto al río Paraguay. El mejor momento es el atardecer.':'Riverside promenade along the Paraguay River. Best at sunset.',
+  'Shoppings y malls':'Shopping malls',
+  'Son el punto de encuentro de la ciudad: se va a comer, al cine, a pasear y a escapar del calor.':'They are the city’s meeting point: people go to eat, catch a movie, walk around and escape the heat.',
+  'El más cercano. Shopping clásico sobre la avenida Mariscal López.':'The closest one. A classic mall on Mariscal López Avenue.',
+  'compras':'shopping', 'gastronomía':'food',
+  'Uno de los shoppings más conocidos de la ciudad, con tiendas, patio de comidas y cine.':'One of the best-known malls in the city, with stores, a food court and a movie theater.',
+  'Shopping moderno en la zona de torres corporativas, con tiendas y restaurantes.':'A modern mall in the office-tower district, with stores and restaurants.',
+  'El barrio comercial más nuevo de la ciudad: tiendas, restaurantes y cafés en calles peatonales con mucho verde.':'The city’s newest commercial district: shops, restaurants and cafés on pedestrian streets with lots of greenery.',
+  'Dónde comer':'Where to eat',
+  'Nuestros restaurantes, cafés y pastelerías favoritos en Asunción, ordenados por tipo de comida. Los que dicen "Favorito" son los que más nos gustaron.':'Our favorite restaurants, cafés and bakeries in Asunción, sorted by type of food. The ones marked "Favorite" are the ones we loved most.',
+  'Gastronomía de autor, con platos variados y delis.':'Chef-driven cuisine with a varied menu and delicious dishes.',
+  'Bistró de cocina de autor, con arte y diseño. Lo más pedido: el ojo de bife madurado y el ceviche.':'Chef-driven bistro with art and design. Most ordered: the dry-aged ribeye and the ceviche.',
+  'Parrillas':'Steakhouses',
+  'Carne a la parrilla, infaltable en Paraguay.':'Grilled meat, a must in Paraguay.',
+  'Terrazas del Paseo La Galería':'Paseo La Galería terraces',
+  'Pastas':'Pasta', 'Pizzerías':'Pizza',
+  'Opciones livianas y saludables.':'Light, healthy options.',
+  'Todo es 100% sin gluten.':'Everything is 100% gluten-free.',
+  'sin gluten':'gluten-free',
+  'Café saludable.':'Healthy café.',
+  'Picoteo':'Drinks & bites',
+  'Para tomar algo y picar algo rico.':'For a drink and something tasty to share.',
+  'Brunch y meriendas':'Brunch & afternoon snacks',
+  'Cafeterías':'Coffee shops',
+  'Probá el brownie.':'Try the brownie.',
+  'Dulces':'Sweets',
+  'Para comprar tortas, cookies o canastas de regalo.':'For cakes, cookies or gift baskets.',
+  'Escapadas de un día':'Day trips',
+  'Todo esto queda a una o dos horas de Asunción. Lo más práctico es ir en auto (alquilado o con chofer).':'All of these are one to two hours from Asunción. Driving is the most practical option (rental car or with a driver).',
+  'Pueblo de artesanos junto al lago Ypacaraí, famoso por su cerámica y sus frutillas.':'A craft town on Lake Ypacaraí, famous for its pottery and strawberries.',
+  'artesanía':'crafts', 'lago':'lake', 'pueblo':'town', 'verano':'summer', 'religión':'religion', 'playa':'beach', 'naturaleza':'nature',
+  'Ciudad de veraneo sobre el lago Ypacaraí. En verano se llena de gente y de vida nocturna.':'A summer resort town on Lake Ypacaraí. In summer it fills up with people and nightlife.',
+  'Ciudad de la Basílica de la Virgen de Caacupé, el centro religioso más importante del país.':'Home of the Basilica of the Virgin of Caacupé, the country’s most important religious site.',
+  'Cada 8 de diciembre recibe una peregrinación enorme: lindo de ver, pero hay mucho tránsito.':'Every December 8 it receives a huge pilgrimage: lovely to see, but expect heavy traffic.',
+  'Otras ciudades para visitar':'Other cities to visit',
+  'Si tenés más días, estos destinos valen el viaje. Hay buses cómodos desde la Terminal de Asunción.':'If you have more days, these destinations are worth the trip. There are comfortable buses from the Asunción bus terminal.',
+  'Itapúa · sur':'Itapúa · south',
+  'Ciudad sobre el río Paraná con playas urbanas y el carnaval más famoso del país.':'A city on the Paraná River with urban beaches and the country’s most famous carnival.',
+  'Combinala con las Misiones Jesuíticas de Trinidad y Jesús, Patrimonio de la Humanidad.':'Combine it with the Jesuit Missions of Trinidad and Jesús, a UNESCO World Heritage Site.',
+  'Ruinas de las reducciones de Trinidad y Jesús de Tavarangue, cerca de Encarnación. Impresionantes.':'Ruins of the Jesuit missions of Trinidad and Jesús de Tavarangue, near Encarnación. Impressive.',
+  'Alto Paraná · este':'Alto Paraná · east',
+  'Polo de compras en la triple frontera. Cerca están la represa de Itaipú y los Saltos del Monday.':'A shopping hub on the triple border. Nearby are the Itaipú Dam and the Monday Falls.',
+  'Desde ahí se cruza a las Cataratas del Iguazú (lado Brasil o Argentina).':'From there you can cross to Iguazú Falls (Brazilian or Argentine side).',
+  'Vida nocturna':'Nightlife',
+  'La noche en Asunción empieza tarde: los bares se llenan después de las 22 h y a los boliches se llega pasada la medianoche. Para ir y volver, siempre Bolt o Uber.':'Nights in Asunción start late: bars fill up after 10 p.m. and people head to clubs after midnight. To get there and back, always use Bolt or Uber.',
+  'Bares':'Bars',
+  'Para tomar algo rico, charlar y arrancar la noche.':'For a good drink, conversation and to kick off the night.',
+  'Bar de alta coctelería especializado en gin, con muchísimas etiquetas para elegir.':'An upscale cocktail bar specializing in gin, with a huge selection of labels.',
+  'La versión asuncena del clásico bar de Buenos Aires, con tragos de autor y cocina.':'Asunción’s version of the classic Buenos Aires bar, with signature drinks and food.',
+  'Bar escondido de cócteles de autor, cada uno inspirado en una canción.':'A hidden bar with signature cocktails, each inspired by a song.',
+  'Boliches':'Nightclubs',
+  'Lugares para salir a bailar hasta la madrugada.':'Places to dance until dawn.',
+  'Uno de los boliches más conocidos y elegidos de Asunción.':'One of the best-known and most popular nightclubs in Asunción.',
+  'Un paseo con varios bares, restaurantes y lugares de fiesta juntos: podés cenar, tomar algo y después salir a bailar sin moverte de ahí.':'A complex with several bars, restaurants and party spots together: you can have dinner, grab a drink and then go dancing without moving.',
+
+  'Pancito de almidón de mandioca y queso. Se vende en todos lados, también en la ruta.':'Small cheese bread made with cassava starch. Sold everywhere, even along the highways.',
+  'No es una sopa: es una torta salada de maíz, queso y cebolla. El clásico.':'It is not a soup: it is a savory cornbread with cheese and onion. The classic.',
+  'Parecida a la sopa, pero con choclo fresco. Más húmeda.':'Similar to sopa paraguaya, but made with fresh corn. Moister.',
+  'Torta plana de almidón y queso, ideal con cocido.':'A flat cassava-starch and cheese pancake, great with cocido.',
+  'Caldo espeso con bolitas de harina de maíz y queso.':'A thick broth with little cornmeal and cheese dumplings.',
+  'Un ritual de fin de semana, siempre con mandioca al costado.':'A weekend ritual, always with cassava on the side.',
+  'De carne, pollo o mandioca. La comida rápida local.':'Filled with beef, chicken or cassava. The local fast food.',
+  'Yerba quemada con azúcar y leche. El desayuno paraguayo.':'Toasted yerba mate with sugar and milk. The Paraguayan breakfast.',
+  'Hola, ¿cómo estás?':'Hi, how are you?', 'Está bien, está lindo':'It’s good, it’s nice', 'Gracias':'Thank you', 'Vamos':'Let’s go',
+
+  'Restaurantes, cafés y dulces':'Restaurants, cafés and sweets', 'Historia y paseos':'History and walks', 'Compras y aire acondicionado':'Shopping and air conditioning', 'A una o dos horas':'One to two hours away', 'Si tenés más días':'If you have more days', 'Bares y boliches':'Bars and nightclubs',
+  'Qué ver':'What to see', 'Escapadas':'Day trips', 'Otras ciudades':'Other cities', 'Empezá acá':'Start here', 'Comida típica':'Local food',
+  'Favorito':'Favorite', 'Mapa ↗':'Map ↗', 'Todas las categorías ↑':'All categories ↑', 'lugar':'place', 'lugares':'places',
+  'Buscar: brunch, pizza, lago…':'Search: brunch, pizza, lake…', 'Buscar en la guía':'Search the guide', 'Secciones':'Sections', 'Lista en preparación':'List coming soon'
+};
+let LANG = 'es';
+try { LANG = localStorage.getItem('guia-lang') || ''; } catch (e) { LANG = ''; }
+if (LANG !== 'es' && LANG !== 'en') LANG = /^es/i.test(navigator.language || 'es') ? 'es' : 'en';
+const tr = x => (LANG === 'en' && x && EN[x] !== undefined) ? EN[x] : x;
+
 const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const mapUrl = it => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(it.q || (it.n + ', ' + (it.z || 'Asunción') + ', Paraguay'));
 const SEC_IC = {interes:'palace', shoppings:'bags', comer:'plate', daytrips:'lake', ciudades:'ruins', noche:'cocktail'};
@@ -366,38 +511,56 @@ const GRP_IC = {'Fine dining':'plate','Parrillas':'grill','Pastas':'pasta','Pizz
 const ITEM_IC = {'Panteón Nacional de los Héroes':'dome','Manzana de la Rivera':'houses','Costanera de Asunción':'lake','Caacupé':'church','Encarnación':'beach','Ciudad del Este':'waterfall','Distrito Perseverancia':'houses'};
 const ph = (src, alt, ic) => `<div class="ph">${src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">` : `<svg role="img" aria-label="${esc(alt)}"><use href="#ic-${ic || 'plate'}"/></svg>`}</div>`;
 
-const card = (it, label, sid) => `<article class="card" data-s="${esc([it.n,it.z,it.d,it.t,label,(it.tags||[]).join(' '),it.fav?'favorito':''].join(' ').toLowerCase())}">
+const both = x => x ? x + ' ' + (EN[x] || '') : '';
+const card = (it, label, sid) => `<article class="card" data-s="${esc([it.n, both(it.z), both(it.d), both(it.t), both(label), ...(it.tags||[]).map(both), it.fav ? 'favorito favorite' : ''].join(' ').toLowerCase())}">
     ${ph(it.img, it.n, it.ic || ITEM_IC[it.n] || GRP_IC[label] || SEC_IC[sid])}
-    <span class="cat">${esc([label, it.z].filter(Boolean).join(' · '))}</span>
-    <h3><span>${esc(it.n)}</span>${it.fav ? '<span class="fav">Favorito</span>' : ''}</h3>
-    ${it.d ? `<p>${esc(it.d)}</p>` : ''}
-    ${it.t ? `<p class="t">${esc(it.t)}</p>` : ''}
-    <div class="links"><a href="${mapUrl(it)}" target="_blank" rel="noopener">Mapa ↗</a>${it.ig ? `<a href="https://www.instagram.com/${encodeURIComponent(it.ig)}/" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</div>
+    <span class="cat">${esc([tr(label), tr(it.z)].filter(Boolean).join(' · '))}</span>
+    <h3><span>${esc(it.n)}</span>${it.fav ? `<span class="fav">${esc(tr('Favorito'))}</span>` : ''}</h3>
+    ${it.d ? `<p>${esc(tr(it.d))}</p>` : ''}
+    ${it.t ? `<p class="t">${esc(tr(it.t))}</p>` : ''}
+    <div class="links"><a href="${mapUrl(it)}" target="_blank" rel="noopener">${esc(tr('Mapa ↗'))}</a>${it.ig ? `<a href="https://www.instagram.com/${encodeURIComponent(it.ig)}/" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</div>
   </article>`;
 const itemsOf = s => s.groups ? s.groups.flatMap(g => g.items) : s.items;
-const empty = s => `<div class="empty"><b>Lista en preparación</b>Estamos eligiendo nuestros favoritos de ${esc(s.title.toLowerCase())}. Volvé pronto.</div>`;
+const empty = s => `<div class="empty"><b>${esc(tr('Lista en preparación'))}</b>${LANG === 'en' ? 'We are still choosing our favorites. Check back soon.' : `Estamos eligiendo nuestros favoritos de ${esc(s.title.toLowerCase())}. Volvé pronto.`}</div>`;
 const body = s => s.groups
-  ? s.groups.map(g => `<div class="grp" data-g><div class="gh"><h3>${esc(g.title)}</h3>${g.intro ? `<p>${esc(g.intro)}</p>` : ''}</div><div class="cards">${g.items.map(it => card(it, g.title, s.id)).join('')}</div></div>`).join('')
+  ? s.groups.map(g => `<div class="grp" data-g><div class="gh"><h3>${esc(tr(g.title))}</h3>${g.intro ? `<p>${esc(tr(g.intro))}</p>` : ''}</div><div class="cards">${g.items.map(it => card(it, g.title, s.id)).join('')}</div></div>`).join('')
   : s.items.length ? `<div class="cards">${s.items.map(it => card(it, '', s.id)).join('')}</div>` : empty(s);
 
-document.getElementById('cats').innerHTML = SECTIONS.map(s => `<section class="sec" id="${s.id}" data-cat>
+/* Textos fijos de la página: se guardan en español para poder volver */
+const STATIC = [...document.querySelectorAll('.logo b, .logo span, header h1, header .txt p, #hola h2, #hola p, #explorar .head h2, #explorar .head p, #basico .head h2, #basico .head p, #basico .k, #basico h3, #basico p, #basico dt, #basico dd, #none, #comida .head h2, #comida .head p, #extra h2, #extra p, #extra .list b, #extra .list span, footer h2, footer p')]
+  .filter(el => !el.children.length && el.textContent.trim()).map(el => [el, el.textContent.trim()]);
+const q = document.getElementById('q'), count = document.getElementById('count'), none = document.getElementById('none');
+const comida = document.getElementById('comida');
+const total = SECTIONS.reduce((a,s)=>a+itemsOf(s).length,0);
+
+const render = () => {
+  document.documentElement.lang = LANG;
+  document.title = tr('Guía de Paraguay');
+  STATIC.forEach(([el, es]) => { el.textContent = tr(es); });
+  q.placeholder = tr('Buscar: brunch, pizza, lago…');
+  q.setAttribute('aria-label', tr('Buscar en la guía'));
+  document.querySelector('nav').setAttribute('aria-label', tr('Secciones'));
+  document.querySelectorAll('#lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === LANG)));
+
+  document.getElementById('cats').innerHTML = SECTIONS.map(s => `<section class="sec" id="${s.id}" data-cat>
   <div class="wrap">
-    <div class="head"><div><h2>${esc(s.title)}</h2><p>${esc(s.intro)}</p></div><a href="#explorar">Todas las categorías ↑</a></div>
+    <div class="head"><div><h2>${esc(tr(s.title))}</h2><p>${esc(tr(s.intro))}</p></div><a href="#explorar">${esc(tr('Todas las categorías ↑'))}</a></div>
     ${body(s)}
   </div></section>`).join('');
+  document.getElementById('comer').after(comida);
 
-document.getElementById('tiles').innerHTML = SECTIONS.map(s => `<a class="tile${TILE_IMG[s.id] ? ' img' : ''}" href="#${s.id}">${ph(TILE_IMG[s.id], s.title, SEC_IC[s.id])}<b>${esc(SHORT[s.id] || s.title)}<small>${esc(SUB[s.id] || '')}${itemsOf(s).length ? ` · ${itemsOf(s).length} lugares` : ''}</small></b></a>`).join('');
+  document.getElementById('tiles').innerHTML = SECTIONS.map(s => `<a class="tile${TILE_IMG[s.id] ? ' img' : ''}" href="#${s.id}">${ph(TILE_IMG[s.id], tr(s.title), SEC_IC[s.id])}<b>${esc(tr(SHORT[s.id] || s.title))}<small>${esc(tr(SUB[s.id] || ''))}${itemsOf(s).length ? ` · ${itemsOf(s).length} ${esc(tr('lugares'))}` : ''}</small></b></a>`).join('');
 
-const navItems = [['basico','Empezá acá'],...SECTIONS.map(s=>[s.id, SHORT[s.id] || s.title]),['comida','Comida típica']];
-document.getElementById('nav').innerHTML = navItems.map(([id,t])=>`<a href="#${id}">${esc(t)}</a>`).join('');
-document.getElementById('comer').after(document.getElementById('comida'));
-document.getElementById('foods').innerHTML = FOODS.map(([n,d])=>`<div><b>${esc(n)}</b><span>${esc(d)}</span></div>`).join('');
-document.getElementById('words').innerHTML = WORDS.map(([g,e])=>`<div><b class="g">${esc(g)}</b><span>${esc(e)}</span></div>`).join('');
-if (HERO_IMG) { document.querySelector('.hero').classList.add('img'); } if (HERO_IMG) document.getElementById('heroph').innerHTML = `<img src="${esc(HERO_IMG)}" alt="Asunción">`;
-if (ME_IMG) document.getElementById('mephoto').innerHTML = `<img src="${esc(ME_IMG)}" alt="Nuestra familia">`;
+  const navItems = [['basico','Empezá acá'],...SECTIONS.map(s=>[s.id, SHORT[s.id] || s.title]),['comida','Comida típica']];
+  document.getElementById('nav').innerHTML = navItems.map(([id,t])=>`<a href="#${id}">${esc(tr(t))}</a>`).join('');
+  document.getElementById('foods').innerHTML = FOODS.map(([n,d])=>`<div><b>${esc(n)}</b><span>${esc(tr(d))}</span></div>`).join('');
+  document.getElementById('words').innerHTML = WORDS.map(([g,e])=>`<div><b class="g">${esc(g)}</b><span>${esc(tr(e))}</span></div>`).join('');
+  run();
+};
 
-const total = SECTIONS.reduce((a,s)=>a+itemsOf(s).length,0);
-const q = document.getElementById('q'), count = document.getElementById('count'), none = document.getElementById('none');
+if (HERO_IMG) { document.querySelector('.hero').classList.add('img'); document.getElementById('heroph').innerHTML = `<img src="${esc(HERO_IMG)}" alt="Asunción">`; }
+if (ME_IMG) document.getElementById('mephoto').innerHTML = `<img src="${esc(ME_IMG)}" alt="">`;
+
 const run = () => {
   const v = q.value.trim().toLowerCase();
   let shown = 0;
@@ -408,11 +571,18 @@ const run = () => {
     sec.classList.toggle('hide', !!v && !any);
   });
   none.style.display = v && !shown ? 'block' : 'none';
-  count.textContent = v ? `${shown} ${shown===1?'lugar':'lugares'}` : `${total} lugares`;
+  const n = v ? shown : total;
+  count.textContent = `${n} ${tr(n === 1 ? 'lugar' : 'lugares')}`;
 };
 q.addEventListener('input', run);
 q.addEventListener('keydown', e => { if (e.key === 'Enter' && q.value.trim()) { const f = document.querySelector('[data-cat]:not(.hide)'); if (f) f.scrollIntoView(); } });
-run();
+document.querySelectorAll('#lang button').forEach(b => b.addEventListener('click', () => {
+  if (LANG === b.dataset.l) return;
+  LANG = b.dataset.l;
+  try { localStorage.setItem('guia-lang', LANG); } catch (e) {}
+  render();
+}));
+render();
 
 /* Dibujos por categoría */
 const F = 'style="fill:var(--beige2)"', B = 'style="fill:var(--beige)"';
