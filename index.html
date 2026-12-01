@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Paraguay</title>
+<meta name="description" content="Guía de Asunción y Paraguay para quien llega por primera vez: dónde comer, qué ver, cómo moverse, escapadas y vida nocturna. Hecha por una familia paraguaya.">
+<meta property="og:title" content="Guía de Paraguay">
+<meta property="og:description" content="Dónde comer, qué ver y cómo moverte en Asunción, por una familia paraguaya.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ece3d3'/%3E%3Cpath d='M32 10c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z' fill='none' stroke='%230f3d2e' stroke-width='4'/%3E%3Ccircle cx='32' cy='26' r='6' fill='%230f3d2e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal travel blog by a local: warm intro, then photo-led sections by type of plan
+   IDEA a modern travel-blog homepage: photo hero, "hola, soy Maga", explore-by-category tiles, rows of photo cards per category
+   PICTURE photos everywhere (hero, tiles, cards); until real photos arrive, black-and-white frames with a fine ñandutí mark
+   COLOUR white, black, greys; dark green #0f3d2e only for small labels and links
+   TYPE Inter Tight + Inter
+   LAYOUT centered logo and nav, full-width hero, 4-column card grids; 2 columns at 720px, 1 on phone */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f7f2e9;--ink:#141414;--soft:#6b665e;--line:#e3dbcd;--tint:#efe8db;--ph:#d9cdb8;--green:#0f3d2e;--beige:#ece3d3;--beige2:#ddd0b9;--bline:#d8ccb7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.4vw,27px)}
+h3{font-size:15.5px;letter-spacing:-.01em}
+p{margin:0 0 1em}
+a{color:var(--green)}
+.wrap{max-width:1160px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(44px,6vw,80px)}
+.sec+.sec{border-top:1px solid var(--line)}
+.muted{color:var(--soft)}
+.logo{text-align:center;padding:26px 16px 14px}
+.logo b{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:22px;letter-spacing:-.03em}
+.logo span{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+nav .scroll{display:flex;justify-content:center;gap:2px;overflow-x:auto;padding:2px max(4vw,16px);scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:13.5px;font-weight:500;padding:12px 12px;min-height:44px;display:flex;align-items:center;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--green);outline:none}
+@media(max-width:900px){nav .scroll{justify-content:flex-start}}
+.ph{position:relative;background:var(--beige);overflow:hidden;display:grid;place-items:center;color:var(--green)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph>svg{width:58%;max-width:170px;aspect-ratio:4/3}
+.hero{position:relative;margin-top:24px;border-radius:4px;overflow:hidden;background:var(--beige);display:flex;flex-direction:column}
+.hero.img{height:clamp(340px,46vw,540px)}
+.hero .ph{position:relative;height:clamp(150px,22vw,260px);background:var(--beige);color:var(--green)}
+.hero.img .ph{position:absolute;inset:0;height:auto}
+.hero .ph>svg{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto}
+.hero.img .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.72))}
+.hero .txt{position:relative;padding:clamp(18px,2.5vw,28px) clamp(20px,4vw,44px) clamp(24px,4vw,44px);color:var(--ink)}
+.hero.img .txt{position:absolute;left:0;right:0;bottom:0}
+.hero.img .txt{color:#fff}
+.hero h1{font-size:clamp(30px,4.4vw,48px);max-width:17ch}
+.hero p{margin:12px 0 0;max-width:48ch;color:var(--soft);font-size:16px}
+.hero.img p{color:#e3e3e3}
+.search{margin-top:20px;max-width:420px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--bline);border-radius:999px;padding:4px 6px 4px 18px}
+.search input{flex:1;font:16px Inter,sans-serif;border:0;padding:10px 0;background:transparent;color:#0b0b0b;outline:none}
+.search span{font-size:12.5px;color:#6b6b6b;padding-right:10px;white-space:nowrap}
+.search:focus-within{outline:2px solid #7cb898;outline-offset:2px}
+.hola{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center;max-width:900px;margin-inline:auto}
+.hola .ph{width:200px;aspect-ratio:1;border-radius:50%}
+.hola .ph>svg{width:64%}
+.hola h2{margin-bottom:12px}
+.hola p{max-width:62ch}
+.hola .sig{color:var(--green);font-weight:500;margin:0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;margin-bottom:22px}
+.head p{margin:6px 0 0;color:var(--soft);max-width:60ch}
+.head a{font-size:13.5px;font-weight:500;text-decoration:none;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{position:relative;display:block;aspect-ratio:4/5;border-radius:4px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--beige)}
+.tile.img{color:#fff}
+.tile .ph{position:absolute;inset:0;background:var(--beige);color:var(--green);place-items:start center;padding-top:14%}
+.tile .ph>svg{width:70%;max-width:220px}
+.tile.img .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
+.tile b{position:absolute;left:16px;bottom:14px;right:16px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.15}
+.tile small{display:block;font-family:Inter,sans-serif;font-weight:400;font-size:13px;color:var(--soft);margin-top:2px}
+.tile.img small{color:#d0d0d0}
+.tile:hover img{transform:scale(1.03)}
+.tile img{transition:transform .4s}
+.basics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.basics div{border-top:1px solid var(--ink);padding-top:14px}
+.basics .k{display:block;font-size:12.5px;color:var(--green);font-weight:500;margin-bottom:6px}
+.basics h3{margin-bottom:6px}
+.basics p{margin:0;color:var(--soft);font-size:14px}
+.basics .wide{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 36px;border-top:2px solid var(--ink)}
+.basics .wide h3{font-size:clamp(20px,2.2vw,24px)}
+.basics .wide p{font-size:15px;color:var(--ink)}
+.facts{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
+.facts div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:var(--soft)}
+.grp+.grp{margin-top:40px}
+.gh{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin-bottom:14px}
+.gh h3{font-size:16px}
+.gh h3::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:9px;vertical-align:2px}
+.gh p{margin:0;color:var(--soft);font-size:13.5px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
+.card{display:flex;flex-direction:column;gap:5px}
+.card .ph{aspect-ratio:4/3;border-radius:4px;margin-bottom:8px}
+.card .cat{font-size:12.5px;font-weight:500;color:var(--green)}
+.card h3{font-size:16.5px;display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.card .fav{flex:none;font-family:Inter,sans-serif;font-size:12px;font-weight:500;letter-spacing:0;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .t{color:var(--ink);font-size:13.5px}
+.links{display:flex;flex-wrap:wrap;gap:0 14px;margin-top:2px}
+.links a{font-size:13px;font-weight:500;text-decoration:none;padding:5px 0;min-height:32px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.empty{border:1px dashed var(--line);border-radius:4px;padding:22px;color:var(--soft);font-size:14px}
+.empty b{color:var(--ink);display:block;margin-bottom:2px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.list div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.list b{font-weight:600}
+.list b.g{color:var(--green)}
+.list span{color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,72px)}
+.two .list{grid-template-columns:minmax(0,1fr);margin-top:16px}
+.noresult{display:none;text-align:center;padding:40px 16px;color:var(--soft)}
+footer{background:var(--beige);color:var(--soft);font-size:14px;padding-block:56px}
+footer h2{color:var(--ink);margin-bottom:10px}
+footer p{max-width:56ch}
+footer .end{margin:28px 0 0;padding-top:18px;border-top:1px solid var(--bline);font-size:13px;color:var(--soft)}
+.hide{display:none!important}
+@media(max-width:960px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cards,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.basics{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.basics .wide{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.two,.list{grid-template-columns:minmax(0,1fr)}.hola{grid-template-columns:minmax(0,1fr);text-align:center}.hola .ph{width:150px;margin-inline:auto}.hola p{margin-inline:auto}}
+@media(max-width:520px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.card h3{font-size:15px}.card .fav{display:none}.basics,.facts{grid-template-columns:minmax(0,1fr)}.basics .wide{grid-column:auto}.list div,.facts div{grid-template-columns:minmax(0,1fr);gap:0}.search span{display:none}.tiles{gap:8px}.tile b{font-size:16px;left:12px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img{transition:none}}
+</style>
+</head>
+<body>
+<svg id="iconlib" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
+
+<div class="logo"><b>Guía de Paraguay</b><span>Asunción y alrededores, por una familia paraguaya</span></div>
+<nav aria-label="Secciones"><div class="scroll" id="nav"></div></nav>
+
+<header class="wrap">
+  <div class="hero">
+    <div class="ph" id="heroph"><svg id="skyline" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+    <div class="txt">
+      <h1>Paraguay para quien llega por primera vez</h1>
+      <p>Dónde comer, qué ver, cómo moverte y todo lo que nadie te avisa antes de aterrizar en Asunción.</p>
+      <label class="search" for="q"><input id="q" type="search" placeholder="Buscar: brunch, pizza, lago…" autocomplete="off" aria-label="Buscar en la guía"><span id="count"></span></label>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="hola">
+  <div class="wrap hola">
+    <div class="ph" id="mephoto"><svg><use href="#ic-mate"/></svg></div>
+    <div>
+      <h2>¡Hola!</h2>
+      <p>Somos una familia paraguaya que viaja mucho y nos encanta recorrer Asunción y Paraguay. Por eso les dejamos esta guía con todo lo necesario para que cualquier turista disfrute al máximo de su estadía.</p>
+      <p>Todo lo que recomendamos acá lo probamos nosotros. Si es tu primera vez, empezá por lo básico, o elegí directamente una categoría.</p>
+      <p class="sig">Con cariño, desde Asunción</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="explorar">
+  <div class="wrap">
+    <div class="head"><div><h2>Explorá por categoría</h2><p>Elegí qué tenés ganas de hacer.</p></div></div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</section>
+
+<section class="sec" id="basico">
+  <div class="wrap">
+    <div class="head"><div><h2>Empezá acá: lo que nadie te cuenta</h2><p>Las cosas que un local da por sentadas y que a un visitante le cambian el viaje.</p></div></div>
+    <div class="basics">
+      <div class="wide"><div><span class="k">Lo más importante</span><h3>Asunción no es una ciudad para caminar</h3></div><p>Las distancias son largas, las veredas son irregulares (o no hay), hace mucho calor y casi no hay recorridos peatonales entre zonas. Lo normal es moverse en Bolt o Uber de puerta a puerta. Caminar sí funciona dentro de una misma zona, como el centro histórico o un shopping y sus alrededores.</p></div>
+      <div><span class="k">Cómo moverte</span><h3>Bolt y Uber</h3><p>Bajate las dos antes de llegar: cuando hay mucha demanda una tarda y otra no. Desde el aeropuerto podés pedir un auto por app o tomar un taxi oficial (más caro).</p></div>
+      <div><span class="k">Clima</span><h3>El calor es en serio</h3><p>De noviembre a marzo es común pasar los 35 °C. Planeá paseos temprano o al atardecer, con agua, protector y ropa liviana.</p></div>
+      <div><span class="k">Lluvia</span><h3>Cuando llueve fuerte, esperá</h3><p>Con tormentas fuertes algunas calles se inundan en minutos (los famosos raudales). No intentes cruzarlas: suele bajar rápido.</p></div>
+      <div><span class="k">Plata</span><h3>Tarjeta en la ciudad, efectivo afuera</h3><p>En Asunción se paga con tarjeta casi en todos lados. En pueblos, mercados y puestos llevá guaraníes en efectivo. Cambiá dólares en casas de cambio.</p></div>
+      <div><span class="k">Seguridad</span><h3>Tranquila, con sentido común</h3><p>No andes con el celular en la mano por la calle, sobre todo en el centro de noche. Para volver tarde, siempre app.</p></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Moneda</dt><dd>Guaraní (₲). 100.000 ₲ es un billete común.</dd></div>
+      <div><dt>Idiomas</dt><dd>Español y guaraní. Poco inglés.</dd></div>
+      <div><dt>Enchufe</dt><dd>Tipo C, 220 V.</dd></div>
+      <div><dt>Emergencias</dt><dd>911</dd></div>
+      <div><dt>Aeropuerto</dt><dd>Silvio Pettirossi (ASU), en Luque, a unos 15 km del centro.</dd></div>
+      <div><dt>Agua</dt><dd>Mejor embotellada.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div id="cats"></div>
+<p class="noresult" id="none">No encontré lugares con esa búsqueda. Probá con otra palabra o un barrio.</p>
+
+<section class="sec" id="comida">
+  <div class="wrap">
+    <div class="head"><div><h2>Comida típica que tenés que probar</h2><p>Más allá de dónde comas, buscá estos nombres en el menú o en cualquier copetín.</p></div></div>
+    <div class="list" id="foods"></div>
+  </div>
+</section>
+
+<section class="sec" id="extra">
+  <div class="wrap two">
+    <div>
+      <h2>Guaraní básico</h2>
+      <p class="muted" style="margin-top:8px">Nadie espera que lo hables, pero una palabra en guaraní saca sonrisas al instante.</p>
+      <div class="list" id="words"></div>
+    </div>
+    <div>
+      <h2>Cuándo venir</h2>
+      <p class="muted" style="margin-top:8px">Se puede todo el año; depende de cuánto calor aguantes.</p>
+      <div class="list">
+        <div><b class="g">Abril a septiembre</b><span>Lo más cómodo. Días templados y algunas olas de frío. En invierno florecen los lapachos y la ciudad se pinta de rosa y amarillo.</span></div>
+        <div><b class="g">Octubre a marzo</b><span>Verano largo y muy caluroso, con tormentas fuertes. Ideal para lagos, piletas y planes de noche.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>¿Venís a Paraguay?</h2>
+    <p>Esta guía la armamos y actualizamos nosotros, con lugares que conocemos y recomendamos de verdad. Si tenés preguntas antes de tu viaje, escribinos.</p>
+    <p class="end">Guía de Paraguay · hecha en Asunción</p>
+  </div>
+</footer>
+
+<script>
+{
+/* Fotos: poné la ruta de cada imagen en img (en los lugares), en TILE_IMG (categorías), HERO_IMG y ME_IMG. */
+const HERO_IMG = '';
+const ME_IMG = '';
+const TILE_IMG = {};
+const SECTIONS = [
+  {id:'interes', title:'Lugares de interés en Asunción', c:'#0f4a36', intro:'La parte histórica de la ciudad se concentra en el centro, cerca de la bahía. Se puede recorrer caminando por la mañana o al atardecer.', items:[
+    {n:'Palacio de López', z:'Centro', d:'Sede del Gobierno, frente a la bahía de Asunción. De noche se ilumina y es una de las postales de la ciudad.', tags:['historia','centro']},
+    {n:'Panteón Nacional de los Héroes', z:'Centro', d:'Monumento donde descansan figuras clave de la historia paraguaya, sobre la calle Palma.', tags:['historia','centro']},
+    {n:'Manzana de la Rivera', z:'Centro', d:'Conjunto de casas históricas restauradas frente al Palacio, hoy centro cultural.', tags:['cultura','centro']},
+    {n:'Costanera de Asunción', z:'Centro', d:'Paseo junto al río Paraguay. El mejor momento es el atardecer.', tags:['aire libre','atardecer']}
+  ]},
+  {id:'shoppings', title:'Shoppings y malls', c:'#c92f6d', intro:'Son el punto de encuentro de la ciudad: se va a comer, al cine, a pasear y a escapar del calor.', items:[
+    {n:'Shopping Mariscal', z:'Asunción', d:'El más cercano. Shopping clásico sobre la avenida Mariscal López.', tags:['compras']},
+    {n:'Shopping del Sol', z:'Asunción', d:'Uno de los shoppings más conocidos de la ciudad, con tiendas, patio de comidas y cine.', tags:['compras']},
+    {n:'Paseo La Galería', z:'Asunción', d:'Shopping moderno en la zona de torres corporativas, con tiendas y restaurantes.', tags:['compras']},
+    {n:'Distrito Perseverancia', z:'Asunción', d:'El barrio comercial más nuevo de la ciudad: tiendas, restaurantes y cafés en calles peatonales con mucho verde.', tags:['compras','gastronomía'], q:'Distrito Perseverancia, Asunción'}
+  ]},
+  {id:'comer', title:'Dónde comer', c:'#c92f6d', intro:'Nuestros restaurantes, cafés y pastelerías favoritos en Asunción, ordenados por tipo de comida. Los que dicen "Favorito" son los que más nos gustaron.', groups:[
+    {title:'Fine dining', intro:'Gastronomía de autor, con platos variados y delis.', items:[
+      {n:'Rayuela', d:'Bistró de cocina de autor, con arte y diseño. Lo más pedido: el ojo de bife madurado y el ceviche.'},
+      {n:'Josephine', fav:true},
+      {n:'Tierra Colorada', ig:'tierra_coloradagastropy'},
+      {n:'Oga', ig:'oga_paraguay'},
+      {n:'Casa Lorenzo', ig:'casalorenzopy'}
+    ]},
+    {title:'Parrillas', intro:'Carne a la parrilla, infaltable en Paraguay.', items:[
+      {n:'Lo de Osvaldo', z:'Terrazas del Paseo La Galería', fav:true},
+      {n:'Toro', ig:'toro.resto'},
+      {n:'Patria', ig:'patriaparrilla'},
+      {n:'La María Cocina y Carbón', z:'Centro'},
+      {n:'La Cabrera', ig:'lacabrera_py'}
+    ]},
+    {title:'Pastas', items:[
+      {n:'Talleyrand del Sol', fav:true},
+      {n:'1688 Restó'},
+      {n:'Musiú'}
+    ]},
+    {title:'Pizzerías', items:[
+      {n:'Mozzafiato', fav:true},
+      {n:'Francescana'},
+      {n:'El Álamo'},
+      {n:'Pizzería Del Popolo'}
+    ]},
+    {title:'Sushi', items:[
+      {n:'Fabric Sushi'},
+      {n:'Pez de Mar Dulce'},
+      {n:'Casa Luma'},
+      {n:'Pira Sushi'},
+      {n:'Hiroshima'},
+      {n:'Kazu Sushi'}
+    ]},
+    {title:'Burgers', items:[
+      {n:'Burguayo'},
+      {n:'Lemoztache'},
+      {n:'La Burguesa'},
+      {n:'Billy Smash', z:'Distrito Perseverancia', q:'Billy Smash, Distrito Perseverancia, Asunción'}
+    ]},
+    {title:'Healthy', intro:'Opciones livianas y saludables.', items:[
+      {n:'Morado', z:'Terrazas del Paseo La Galería'},
+      {n:'La Nutry'},
+      {n:'Carácter Sagrado'},
+      {n:'Pakurí', tags:['sin gluten'], t:'Todo es 100% sin gluten.'},
+      {n:'Bite a Bite', d:'Café saludable.'},
+      {n:'Hey Life'}
+    ]},
+    {title:'Picoteo', intro:'Para tomar algo y picar algo rico.', items:[
+      {n:'La Provista'},{n:'La Quesería'},{n:'Molas'}
+    ]},
+    {title:'Brunch y meriendas', items:[
+      {n:'El Café de Acá', z:'Tte. Héctor Vera'},
+      {n:'Pederzani'},
+      {n:'Karu'},
+      {n:'Leído Café'},
+      {n:'Vecino de Barrio'}
+    ]},
+    {title:'Cafeterías', items:[
+      {n:'La Galette', fav:true},
+      {n:'Tía Laura', fav:true},
+      {n:'Florentino', fav:true},
+      {n:'Juan Valdez'},
+      {n:'Nunciata'},
+      {n:'Matcha Mia'},
+      {n:'Oveja Negra', t:'Probá el brownie.'}
+    ]},
+    {title:'Dulces', intro:'Para comprar tortas, cookies o canastas de regalo.', items:[
+      {n:'Demavie'},{n:'Papaseit'},{n:'Tea Time'}
+    ]}
+  ]},
+  {id:'daytrips', title:'Escapadas de un día', c:'#b8421b', intro:'Todo esto queda a una o dos horas de Asunción. Lo más práctico es ir en auto (alquilado o con chofer).', items:[
+    {n:'Areguá', z:'Central', d:'Pueblo de artesanos junto al lago Ypacaraí, famoso por su cerámica y sus frutillas.', tags:['artesanía','lago','pueblo']},
+    {n:'San Bernardino', z:'Cordillera', d:'Ciudad de veraneo sobre el lago Ypacaraí. En verano se llena de gente y de vida nocturna.', tags:['lago','verano']},
+    {n:'Caacupé', z:'Cordillera', d:'Ciudad de la Basílica de la Virgen de Caacupé, el centro religioso más importante del país.', t:'Cada 8 de diciembre recibe una peregrinación enorme: lindo de ver, pero hay mucho tránsito.', tags:['religión','pueblo']},
+  ]},
+  {id:'ciudades', title:'Otras ciudades para visitar', c:'#0f4a36', intro:'Si tenés más días, estos destinos valen el viaje. Hay buses cómodos desde la Terminal de Asunción.', items:[
+    {n:'Encarnación', z:'Itapúa · sur', d:'Ciudad sobre el río Paraná con playas urbanas y el carnaval más famoso del país.', t:'Combinala con las Misiones Jesuíticas de Trinidad y Jesús, Patrimonio de la Humanidad.', tags:['playa','historia']},
+    {n:'Misiones Jesuíticas', z:'Itapúa · sur', d:'Ruinas de las reducciones de Trinidad y Jesús de Tavarangue, cerca de Encarnación. Impresionantes.', tags:['historia','UNESCO'], q:'Santísima Trinidad de Paraná, Paraguay'},
+    {n:'Ciudad del Este', z:'Alto Paraná · este', d:'Polo de compras en la triple frontera. Cerca están la represa de Itaipú y los Saltos del Monday.', t:'Desde ahí se cruza a las Cataratas del Iguazú (lado Brasil o Argentina).', tags:['compras','naturaleza']},
+  ]},
+  {id:'noche', title:'Vida nocturna', c:'#c92f6d', intro:'La noche en Asunción empieza tarde: los bares se llenan después de las 22 h y a los boliches se llega pasada la medianoche. Para ir y volver, siempre Bolt o Uber.', groups:[
+    {title:'Bares', intro:'Para tomar algo rico, charlar y arrancar la noche.', items:[
+      {n:'Casa Gin', z:'Rooftop delSol', d:'Bar de alta coctelería especializado en gin, con muchísimas etiquetas para elegir.', q:'Casa Gin, Shopping del Sol, Asunción'},
+      {n:'La Fernetería', z:'Rooftop delSol', d:'La versión asuncena del clásico bar de Buenos Aires, con tragos de autor y cocina.', q:'La Fernetería, Shopping del Sol, Asunción'},
+      {n:'Dorsia', z:'Villa Morra', d:'Bar escondido de cócteles de autor, cada uno inspirado en una canción.', ig:'dorsia.py'},
+      {n:'España 575', z:'Carmelitas', q:'Avenida España 575, Asunción'}
+    ]},
+    {title:'Boliches', intro:'Lugares para salir a bailar hasta la madrugada.', items:[
+      {n:'Morgan Warehouse', z:'Villa Morra', d:'Uno de los boliches más conocidos y elegidos de Asunción.'},
+      {n:'Fresa'},
+      {n:'Paseo Carmelitas', z:'Carmelitas', d:'Un paseo con varios bares, restaurantes y lugares de fiesta juntos: podés cenar, tomar algo y después salir a bailar sin moverte de ahí.', q:'Paseo Carmelitas, Asunción'}
+    ]}
+  ]},
+];
+
+const FOODS = [
+  ['Chipa','Pancito de almidón de mandioca y queso. Se vende en todos lados, también en la ruta.'],
+  ['Sopa paraguaya','No es una sopa: es una torta salada de maíz, queso y cebolla. El clásico.'],
+  ['Chipa guasu','Parecida a la sopa, pero con choclo fresco. Más húmeda.'],
+  ['Mbejú','Torta plana de almidón y queso, ideal con cocido.'],
+  ['Vori vori','Caldo espeso con bolitas de harina de maíz y queso.'],
+  ['Asado','Un ritual de fin de semana, siempre con mandioca al costado.'],
+  ['Empanadas','De carne, pollo o mandioca. La comida rápida local.'],
+  ['Cocido','Yerba quemada con azúcar y leche. El desayuno paraguayo.']
+];
+
+const WORDS = [
+  ["Mba'éichapa","Hola, ¿cómo estás?"],
+  ['Iporã','Está bien, está lindo'],
+  ['Aguyje','Gracias'],
+  ['Jaha','Vamos']
+];
+
+
+const SUB = {comer:'Restaurantes, cafés y dulces', interes:'Historia y paseos', shoppings:'Compras y aire acondicionado', daytrips:'A una o dos horas', ciudades:'Si tenés más días', noche:'Bares y boliches'};
+const SHORT = {interes:'Qué ver', daytrips:'Escapadas', ciudades:'Otras ciudades', comer:'Dónde comer', noche:'Vida nocturna'};
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const mapUrl = it => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(it.q || (it.n + ', ' + (it.z || 'Asunción') + ', Paraguay'));
+const SEC_IC = {interes:'palace', shoppings:'bags', comer:'plate', daytrips:'lake', ciudades:'ruins', noche:'cocktail'};
+const GRP_IC = {'Fine dining':'plate','Parrillas':'grill','Pastas':'pasta','Pizzerías':'pizza','Sushi':'sushi','Burgers':'burger','Healthy':'salad','Picoteo':'board','Brunch y meriendas':'brunch','Cafeterías':'cup','Dulces':'cake','Bares':'cocktail','Boliches':'disco'};
+const ITEM_IC = {'Panteón Nacional de los Héroes':'dome','Manzana de la Rivera':'houses','Costanera de Asunción':'lake','Caacupé':'church','Encarnación':'beach','Ciudad del Este':'waterfall','Distrito Perseverancia':'houses'};
+const ph = (src, alt, ic) => `<div class="ph">${src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">` : `<svg role="img" aria-label="${esc(alt)}"><use href="#ic-${ic || 'plate'}"/></svg>`}</div>`;
+
+const card = (it, label, sid) => `<article class="card" data-s="${esc([it.n,it.z,it.d,it.t,label,(it.tags||[]).join(' '),it.fav?'favorito':''].join(' ').toLowerCase())}">
+    ${ph(it.img, it.n, it.ic || ITEM_IC[it.n] || GRP_IC[label] || SEC_IC[sid])}
+    <span class="cat">${esc([label, it.z].filter(Boolean).join(' · '))}</span>
+    <h3><span>${esc(it.n)}</span>${it.fav ? '<span class="fav">Favorito</span>' : ''}</h3>
+    ${it.d ? `<p>${esc(it.d)}</p>` : ''}
+    ${it.t ? `<p class="t">${esc(it.t)}</p>` : ''}
+    <div class="links"><a href="${mapUrl(it)}" target="_blank" rel="noopener">Mapa ↗</a>${it.ig ? `<a href="https://www.instagram.com/${encodeURIComponent(it.ig)}/" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</div>
+  </article>`;
+const itemsOf = s => s.groups ? s.groups.flatMap(g => g.items) : s.items;
+const empty = s => `<div class="empty"><b>Lista en preparación</b>Estamos eligiendo nuestros favoritos de ${esc(s.title.toLowerCase())}. Volvé pronto.</div>`;
+const body = s => s.groups
+  ? s.groups.map(g => `<div class="grp" data-g><div class="gh"><h3>${esc(g.title)}</h3>${g.intro ? `<p>${esc(g.intro)}</p>` : ''}</div><div class="cards">${g.items.map(it => card(it, g.title, s.id)).join('')}</div></div>`).join('')
+  : s.items.length ? `<div class="cards">${s.items.map(it => card(it, '', s.id)).join('')}</div>` : empty(s);
+
+document.getElementById('cats').innerHTML = SECTIONS.map(s => `<section class="sec" id="${s.id}" data-cat>
+  <div class="wrap">
+    <div class="head"><div><h2>${esc(s.title)}</h2><p>${esc(s.intro)}</p></div><a href="#explorar">Todas las categorías ↑</a></div>
+    ${body(s)}
+  </div></section>`).join('');
+
+document.getElementById('tiles').innerHTML = SECTIONS.map(s => `<a class="tile${TILE_IMG[s.id] ? ' img' : ''}" href="#${s.id}">${ph(TILE_IMG[s.id], s.title, SEC_IC[s.id])}<b>${esc(SHORT[s.id] || s.title)}<small>${esc(SUB[s.id] || '')}${itemsOf(s).length ? ` · ${itemsOf(s).length} lugares` : ''}</small></b></a>`).join('');
+
+const navItems = [['basico','Empezá acá'],...SECTIONS.map(s=>[s.id, SHORT[s.id] || s.title]),['comida','Comida típica']];
+document.getElementById('nav').innerHTML = navItems.map(([id,t])=>`<a href="#${id}">${esc(t)}</a>`).join('');
+document.getElementById('comer').after(document.getElementById('comida'));
+document.getElementById('foods').innerHTML = FOODS.map(([n,d])=>`<div><b>${esc(n)}</b><span>${esc(d)}</span></div>`).join('');
+document.getElementById('words').innerHTML = WORDS.map(([g,e])=>`<div><b class="g">${esc(g)}</b><span>${esc(e)}</span></div>`).join('');
+if (HERO_IMG) { document.querySelector('.hero').classList.add('img'); } if (HERO_IMG) document.getElementById('heroph').innerHTML = `<img src="${esc(HERO_IMG)}" alt="Asunción">`;
+if (ME_IMG) document.getElementById('mephoto').innerHTML = `<img src="${esc(ME_IMG)}" alt="Nuestra familia">`;
+
+const total = SECTIONS.reduce((a,s)=>a+itemsOf(s).length,0);
+const q = document.getElementById('q'), count = document.getElementById('count'), none = document.getElementById('none');
+const run = () => {
+  const v = q.value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('[data-cat]').forEach(sec => {
+    let any = false;
+    sec.querySelectorAll('.card').forEach(cd => { const ok = !v || cd.dataset.s.includes(v); cd.classList.toggle('hide', !ok); if (ok) { any = true; shown++; } });
+    sec.querySelectorAll('[data-g]').forEach(gr => gr.classList.toggle('hide', !!v && !gr.querySelector('.card:not(.hide)')));
+    sec.classList.toggle('hide', !!v && !any);
+  });
+  none.style.display = v && !shown ? 'block' : 'none';
+  count.textContent = v ? `${shown} ${shown===1?'lugar':'lugares'}` : `${total} lugares`;
+};
+q.addEventListener('input', run);
+q.addEventListener('keydown', e => { if (e.key === 'Enter' && q.value.trim()) { const f = document.querySelector('[data-cat]:not(.hide)'); if (f) f.scrollIntoView(); } });
+run();
+
+/* Dibujos por categoría */
+const F = 'style="fill:var(--beige2)"', B = 'style="fill:var(--beige)"';
+const ICONS = {
+  cup: `<ellipse cx="60" cy="72" rx="32" ry="6" ${F}/><path d="M38 38h40v12c0 12-9 20-20 20s-20-8-20-20z" ${F}/><path d="M78 42c9 0 11 11 1 14"/><path d="M50 30c-3-4 3-6 0-11M60 30c-3-4 3-6 0-11M70 30c-3-4 3-6 0-11"/>`,
+  pizza: `<circle cx="60" cy="46" r="31" ${F}/><circle cx="60" cy="46" r="24"/><path d="M60 46V22M60 46l21 12M60 46l-21 12"/><circle cx="51" cy="34" r="3.5"/><circle cx="71" cy="39" r="3.5"/><circle cx="59" cy="60" r="3.5"/><circle cx="45" cy="50" r="3"/><circle cx="74" cy="55" r="3"/>`,
+  burger: `<path d="M32 44c0-14 12-22 28-22s28 8 28 22z" ${F}/><path d="M48 31l2 1M60 28l2 1M71 32l2 1"/><path d="M30 49c4-3 7 3 11 0s7 3 11 0 7 3 11 0 7 3 11 0 7 3 11 0 6 3 6 0"/><rect x="32" y="53" width="56" height="8" rx="4" ${F}/><path d="M32 65h56v2c0 4-3 6-6 6H38c-3 0-6-2-6-6z" ${F}/>`,
+  plate: `<circle cx="60" cy="46" r="26" ${F}/><circle cx="60" cy="46" r="18"/><path d="M20 22v12c0 5 8 5 8 0V22M24 22v12M24 39v33"/><path d="M98 22c-5 4-6 15-2 21v29"/>`,
+  grill: `<rect x="28" y="42" width="64" height="24" rx="3" ${F}/><path d="M38 42v24M50 42v24M62 42v24M74 42v24M86 42v24"/><path d="M42 38c-2-9 10-13 20-11s20 2 18 10-10 7-20 6-16 0-18-5z" ${F}/><path d="M34 66l-4 12M86 66l4 12"/><path d="M48 22c-4-5 2-8 0-13M60 20c-4-5 2-8 0-13M72 22c-4-5 2-8 0-13"/>`,
+  pasta: `<path d="M24 46h72c0 16-15 26-36 26S24 62 24 46z" ${F}/><path d="M32 46c2-9 8-9 10 0s8-9 10 0 8-9 10 0 8-9 10 0 8-9 10 0"/><path d="M58 38c4-7 11-7 13-2-4 4-9 4-13 2z" ${F}/><path d="M44 26c-3-4 3-6 0-10M60 22c-3-4 3-6 0-10M76 26c-3-4 3-6 0-10"/>`,
+  salad: `<path d="M24 48h72c0 14-15 24-36 24S24 62 24 48z" ${F}/><path d="M34 48c0-10 10-16 18-12-2 8-10 12-18 12z"/><path d="M50 46c2-12 14-16 22-10-4 8-12 10-22 10z"/><path d="M70 48c4-8 14-10 18-4-4 4-10 6-18 4z"/><circle cx="46" cy="41" r="4"/><circle cx="80" cy="40" r="3"/>`,
+  board: `<rect x="14" y="54" width="66" height="14" rx="7" ${F}/><path d="M80 61h7"/><path d="M24 54l14-15 14 15z" ${F}/><circle cx="36" cy="49" r="2"/><circle cx="62" cy="48" r="4"/><circle cx="69" cy="44" r="4"/><circle cx="68" cy="51" r="4"/><path d="M92 18h18c0 13-4 19-9 19s-9-6-9-19zM101 37v27M94 64h14"/>`,
+  brunch: `<ellipse cx="60" cy="68" rx="44" ry="7" ${F}/><path d="M22 58c4-14 18-22 32-20 14-2 28 6 32 20-6-2-12-2-16 2-4-6-10-8-16-8s-12 2-16 8c-4-4-10-4-16-2z" ${F}/><path d="M44 40l4 18M70 40l-4 18M58 38v14"/>`,
+  cake: `<rect x="34" y="38" width="52" height="28" rx="3" ${F}/><path d="M34 46c4 4 6-2 10 2s6-2 10 2 6-2 10 2 6-2 10 2 6-2 12 0"/><path d="M24 66h72M60 66v8M46 74h28"/><circle cx="48" cy="34" r="3.5"/><circle cx="60" cy="33" r="3.5"/><circle cx="72" cy="34" r="3.5"/>`,
+  palace: `<rect x="16" y="46" width="88" height="28" ${F}/>${[22,34,46,66,78,90].map(x=>`<path d="M${x} 74V62a4 4 0 0 1 8 0v12"/>`).join('')}<rect x="50" y="24" width="20" height="22" ${F}/><path d="M50 24c0-7 4-11 10-11s10 4 10 11"/><path d="M60 13V4l7 3-7 3"/><path d="M56 31v8M64 31v8"/><path d="M6 78h108"/>`,
+  dome: `<rect x="28" y="48" width="64" height="26" ${F}/><path d="M36 52v22M47 52v22M58 52v22M69 52v22M80 52v22"/><path d="M24 48h72"/><path d="M40 48c0-17 9-25 20-25s20 8 20 25" ${F}/><path d="M60 23v-9M56 14h8"/><path d="M10 78h100"/>`,
+  houses: `<path d="M10 74V48l16-11 16 11v26z" ${F}/><path d="M42 74V52h32v22z" ${F}/><path d="M74 74V46l18-11 18 11v28z" ${F}/><path d="M22 74v-10h8v10M54 60h8v6h-8zM87 74v-11h10v11M20 52h4M28 52h4M84 50h4M96 50h4"/><path d="M4 78h112"/>`,
+  bags: `<path d="M26 34h36l-3 40H29z" ${F}/><path d="M36 34c0-11 16-11 16 0"/><path d="M58 44h32l-2 30H60z" ${F}/><path d="M66 44c0-9 16-9 16 0"/>`,
+  lake: `<circle cx="88" cy="24" r="8"/><path d="M8 56c14-18 28-22 42-10 10-12 26-14 40-2 8-4 16-2 22 4v6H8z" ${F}/><path d="M14 68h22M46 68h30M86 68h18M26 76h26M64 76h24"/>`,
+  church: `<rect x="24" y="30" width="14" height="44" ${F}/><rect x="82" y="30" width="14" height="44" ${F}/><path d="M38 74V44l22-14 22 14v30z" ${F}/><path d="M54 74v-12a6 6 0 0 1 12 0v12"/><path d="M31 30v-8M28 25h6M89 30v-8M86 25h6M60 30v-8M57 25h6"/><path d="M8 78h104"/>`,
+  beach: `<circle cx="78" cy="26" r="10"/><path d="M78 10v-4M94 26h4M90 14l3-3"/><path d="M8 54c6-4 10 4 16 0s10 4 16 0 10 4 16 0 10 4 16 0 10 4 16 0 10 4 16 0"/><path d="M8 64c24-6 60-6 104 2v12H8z" ${F}/><path d="M30 70V42"/><path d="M14 44c4-10 28-10 32 0z" ${F}/>`,
+  ruins: `<path d="M12 74V40l12-4 10 3 12-5 12 4 14-3 12 4 12-2 12 4v33z" ${F}/>${[20,46,72].map(x=>`<path d="M${x} 74V56a10 10 0 0 1 20 0v18z" ${B}/>`).join('')}<path d="M4 78h112"/>`,
+  waterfall: `<path d="M8 32h42l4 44H8zM70 32h42v44H66z" ${F}/><path d="M53 32c0 16 2 30 4 44M60 32v44M67 32c0 16-2 30-4 44"/><circle cx="20" cy="26" r="6"/><circle cx="32" cy="24" r="7"/><circle cx="90" cy="24" r="7"/><circle cx="102" cy="27" r="5"/><path d="M6 80c24-4 84-4 108 0"/>`,
+  cocktail: `<path d="M26 24h40L46 48z" ${F}/><path d="M46 48v22M35 70h22"/><circle cx="52" cy="32" r="3"/><path d="M52 32l9-14"/><rect x="74" y="34" width="22" height="36" rx="2" ${F}/><path d="M89 34l6-16"/><rect x="78" y="46" width="6" height="6"/><rect x="85" y="54" width="6" height="6"/>`,
+  disco: `<path d="M60 4v14"/><circle cx="60" cy="44" r="25" ${F}/><path d="M35 44h50M38 31h44M38 57h44M60 19v50M48 21c-6 12-6 34 0 46M72 21c6 12 6 34 0 46"/><path d="M18 20v8M14 24h8M100 60v8M96 64h8M100 16v6M97 19h6M20 66v6M17 69h6"/>`,
+  sushi: `<path d="M12 72h96"/><circle cx="32" cy="54" r="14" ${F}/><circle cx="32" cy="54" r="6"/><rect x="56" y="52" width="44" height="16" rx="8" ${F}/><path d="M54 52c4-10 42-12 48-2-6 4-42 6-48 2z" ${F}/><path d="M68 44l3 5M80 42l3 6M91 44l2 5"/><path d="M22 18l78 12M20 26l80 8"/>`,
+  mate: `<path d="M40 32h38v32c0 7-5 12-12 12H52c-7 0-12-5-12-12z" ${F}/><path d="M40 42h38M40 60h38"/><path d="M66 32L80 8M78 6l6 3"/><path d="M46 28c4-5 10-5 14 0" ${F}/>`
+};
+document.getElementById('iconlib').innerHTML = Object.entries(ICONS).map(([k, v]) => `<symbol id="ic-${k}" viewBox="0 0 120 90"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${v}</g></symbol>`).join('');
+
+/* Horizonte de Asunción en la portada */
+let sk = '', x = 0, seed = 11;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+while (x < 1200) {
+  const w = 34 + rnd() * 46, h = 50 + rnd() * 150;
+  if (x > 470 && x < 730) { x = 730; continue; }
+  sk += `<rect x="${x.toFixed(0)}" y="${(240 - h).toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" ${F}/>`;
+  for (let wy = 240 - h + 12; wy < 228; wy += 16) sk += `<path d="M${(x + 9).toFixed(0)} ${wy.toFixed(0)}h${(w - 18).toFixed(0)}" opacity=".45"/>`;
+  x += w + 6 + rnd() * 14;
+}
+sk += `<g transform="translate(510 120) scale(1.5)">${ICONS.palace}</g>`;
+sk += `<path d="M0 246h1200"/><path d="M40 262h140M260 262h220M560 262h160M800 262h180M1040 262h120M120 278h200M420 278h160M680 278h240M1000 278h160" opacity=".6"/>`;
+document.getElementById('skyline').innerHTML = `<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".8">${sk}</g>`;
+
+}
+</script>
+</body>
+</html>
